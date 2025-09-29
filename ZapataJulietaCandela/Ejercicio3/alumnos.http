@@ -1,0 +1,67 @@
+@url = http://localhost:3000
+
+### Obtener todas las materias
+GET {{url}}/materias
+
+### Crear una materia
+POST {{url}}/materias
+Content-Type: application/json
+
+{
+  "nombre": "Lengua"
+}
+
+### Actualizar una materia
+PUT {{url}}/materias/1
+Content-Type: application/json
+
+{
+  "nombre": "Lengua y Literatura"
+}
+
+### Eliminar una materia
+DELETE {{url}}/materias/1
+
+### Obtener todos los alumnos
+GET {{url}}/alumnos
+
+### Crear un alumno
+POST {{url}}/alumnos    
+Content-Type: application/json
+
+{
+  "nombre": "Julieta Zapata"
+}
+
+### Actualizar un alumno
+PUT {{url}}/alumnos/1
+Content-Type: application/json
+
+{
+  "nombre": "Julieta Candela Zapata"
+}
+
+### Eliminar un alumno
+DELETE {{url}}/alumnos/1
+
+### Inscribir un alumno en una materia
+POST {{url}}/alumnos/inscripcion/1
+Content-Type: application/json
+
+{
+  "idAlumno": 1,
+  "idMateria": 2,
+  "nota1": 8,
+  "nota2": 7,
+  "nota3": 9
+}
+
+### Actualizar notas de alumno
+PUT {{url}}/alumnos/notas/2
+Content-Type: application/json
+
+{
+  "nota1": 9,
+  "nota2": 8,
+  "nota3": 10
+}
