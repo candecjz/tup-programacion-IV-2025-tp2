@@ -1,0 +1,27 @@
+@url = http://localhost:3000
+
+### Obtener todas las tareas
+GET {{url}}/tareas
+
+### Crear una tarea
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+  "descripcion": "Nuesdvassag tbzdarea",
+  "completada": false
+}
+
+### Actualizar una tarea
+PUT {{url}}/tareas/14
+Content-Type: application/json
+
+{
+  "completado": true
+}
+
+### Filtrar estado de tareas
+GET {{url}}/tareas?completado=false
+
+### Eliminar tarea
+DELETE {{url}}/tareas/10
